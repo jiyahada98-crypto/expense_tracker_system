@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="gu"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>સંપર્ક કરો | ગુજરાતી ફૂડવિવા - Recipe Website</title>
+<meta name="description" content="સ્વાદિષ્ટ ગુજરાતી વાનગીઓ — Gujarati FoodViva">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body><header class="site-header">
+  <div class="header-top wrap">
+    <a class="brand" href="index.html">
+      <span class="logo-box"><svg class="logo-svg" viewBox="0 0 120 120" role="img" aria-label="ગુજરાતી સ્વાદ લોગો">
+<circle cx="60" cy="60" r="57" fill="#fff8ec" stroke="#0B4F6C" stroke-width="3"/>
+<circle cx="60" cy="60" r="48" fill="none" stroke="#e08a1e" stroke-width="2" stroke-dasharray="4 4"/>
+<ellipse cx="60" cy="66" rx="34" ry="12" fill="#c98a2d"/>
+<ellipse cx="60" cy="62" rx="34" ry="12" fill="#f4c95d"/>
+<circle cx="42" cy="58" r="9" fill="#b3392e"/><circle cx="60" cy="54" r="10" fill="#fff3d6"/>
+<circle cx="78" cy="58" r="9" fill="#2e7d32"/>
+<path d="M50 42 q4-8 0-14 M62 42 q4-8 0-14 M74 42 q4-8 0-14" stroke="#006699" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="78" y="78" width="30" height="7" rx="3.5" transform="rotate(35 78 78)" fill="#a9713a"/>
+<path d="M22 88 q10-12 20-4 q-8 12-20 4z" fill="#43a047"/><path d="M30 96 q12-8 20 0 q-10 8-20 0z" fill="#66bb6a"/>
+</svg><span class="logo-text">ગુજરાતી સ્વાદ<small>Gujarati FoodViva</small></span></span>
+      <span class="brand-text"><span class="brand-name">ગુજરાતી ફૂડવિવા <span class="brand-en">(Gujarati FoodViva)</span></span>
+      <span class="tagline">✿ સ્વાદિષ્ટ ગુજરાતી વાનગીઓ ✿</span></span>
+    </a>
+    <form class="search-form" action="index.html" method="get" role="search">
+      <input type="search" name="q" id="header-search" placeholder="વાનગી શોધો... (Search recipes)" aria-label="વાનગી શોધો">
+      <button type="submit" aria-label="શોધો">🔍 શોધો</button>
+    </form>
+    <div class="header-icons">
+      <a class="icon-btn" href="index.html?fav=1" title="મારી મનપસંદ વાનગીઓ" aria-label="મનપસંદ વાનગીઓ">♡</a>
+      <a class="icon-btn" href="about.html" title="અમારા વિશે" aria-label="અમારા વિશે">👤</a>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="મુખ્ય મેનુ"><div class="wrap nav-inner"><a href="index.html" class="">હોમ</a><a href="breakfast.html" class="">નાસ્તો</a><a href="paneer.html" class="">પનીર વાનગીઓ</a><a href="curries.html" class="">શાક &amp; કરી</a><a href="sweets.html" class="">મીઠાઈઓ</a><a href="thali.html" class="">ગુજરાતી થાળી</a><a href="dal-kadhi.html" class="">દાળ &amp; કઢી</a><a href="pickles-chutneys.html" class="">અથાણાં &amp; ચટણી</a></div></nav>
+</header><main><section class="page-hero"><div class="wrap">
+<p class="breadcrumb"><a href="index.html">હોમ</a> › સંપર્ક કરો</p>
+<h1>સંપર્ક કરો <span class="title-en">(Contact Us)</span></h1>
+<p>તમારી વાનગી, સૂચન કે પ્રશ્ન — અમને લખો, અમને સાંભળવું ગમશે!</p></div></section>
+<section class="wrap section contact-grid">
+<div class="panel"><h2>સંપર્ક માહિતી</h2>
+<p>📧 <strong>ઈમેઈલ:</strong> hello@gujaratifoodviva.example</p>
+<p>📍 <strong>સરનામું:</strong> અમદાવાદ, ગુજરાત</p>
+<p>🕙 <strong>સમય:</strong> સવારે 10 – સાંજે 7 (સોમ–શનિ)</p>
+<p>તમારી પોતાની કુટુંબની ખાસ વાનગી અહીં મૂકવી છે? ફોર્મમાં વાનગીનું નામ અને ટૂંકી રીત લખી મોકલો.</p></div>
+<form class="panel" id="contact-form" novalidate>
+<h2>સંદેશ મોકલો</h2>
+<label>તમારું નામ *<input type="text" id="cf-name" placeholder="દા.ત. પ્રિયા પટેલ"><span class="field-error" id="err-name"></span></label>
+<label>ઈમેઈલ *<input type="email" id="cf-email" placeholder="you@example.com"><span class="field-error" id="err-email"></span></label>
+<label>વિષય *<input type="text" id="cf-subject" placeholder="દા.ત. નવી વાનગીનું સૂચન"><span class="field-error" id="err-subject"></span></label>
+<label>સંદેશ *<textarea id="cf-message" rows="5" placeholder="તમારો સંદેશ અહીં લખો..."></textarea><span class="field-error" id="err-message"></span></label>
+<button type="submit" class="btn btn-wide">સંદેશ મોકલો ✉️</button>
+<p class="form-success" id="form-success" hidden>✅ આભાર! તમારો સંદેશ મળી ગયો છે. અમે જલ્દી જવાબ આપીશું.</p>
+</form></section></main><footer class="site-footer"><div class="wrap footer-grid">
+  <div><h3>ગુજરાતી ફૂડવિવા</h3><p>દરરોજ નવી રેસિપી, ઘરનો સ્વાદ. અસલ ગુજરાતી વાનગીઓ સરળ ભાષામાં, ઘર બેઠા બનાવો.</p></div>
+  <div><h3>વાનગીઓના પ્રકાર</h3><ul><li><a href="breakfast.html">નાસ્તો</a></li><li><a href="paneer.html">પનીર વાનગીઓ</a></li><li><a href="curries.html">શાક &amp; કરી</a></li><li><a href="sweets.html">મીઠાઈઓ</a></li><li><a href="thali.html">ગુજરાતી થાળી</a></li><li><a href="dal-kadhi.html">દાળ &amp; કઢી</a></li><li><a href="pickles-chutneys.html">અથાણાં &amp; ચટણી</a></li></ul></div>
+  <div><h3>ઝડપી લિંક</h3><ul>
+    <li><a href="index.html">હોમ</a></li><li><a href="about.html">અમારા વિશે</a></li>
+    <li><a href="contact.html">સંપર્ક કરો</a></li><li><a href="index.html?fav=1">મનપસંદ વાનગીઓ</a></li>
+    <li><a href="about.html#privacy">Privacy Policy</a></li></ul></div>
+  <div><h3>સંપર્ક</h3><p>📧 hello@gujaratifoodviva.example<br>📍 અમદાવાદ, ગુજરાત<br>🕙 સવારે 10 – સાંજે 7</p></div>
+</div><div class="footer-bottom">© <span class="year">2026</span> ગુજરાતી ફૂડવિવા | દરરોજ નવી રેસિપી, ઘરનો સ્વાદ</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script></body></html>
